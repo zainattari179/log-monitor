@@ -1,0 +1,42 @@
+# Automated Log Monitor and Alert System
+
+A cybersecurity defensive tool that monitors server log files in real-time, detects suspicious activity, and generates security alerts — simulating Blue Team operations.
+
+What It Does
+- Monitors an Apache-style access.log file in real-time
+- Detects if any single IP address makes 5 or more failed login attempts within 30 seconds
+- If threshold is crossed, generates a Security Alert in threats.txt file
+- Simulates real-world Intrusion Detection System (IDS) behavior
+
+ Project Files
+- log_generator.py — Generates fake Apache access log entries with random IPs and status codes
+- log_monitor.py — Monitors the log file in real-time and detects brute force attempts
+- access.log — Sample log file that gets monitored
+- threats.txt — Gets created automatically when a Security Alert is triggered
+
+ How To Run
+
+### Step 1 — Run Log Generator First
+Open terminal and run:
+python log_generator.py
+
+This will start generating fake log entries into access.log file.
+
+ Step 2 — Run Log Monitor In Second Terminal
+Open a second terminal and run:
+python log_monitor.py
+
+This will start monitoring access.log in real-time and detect any suspicious IPs.
+
+Step 3 — Check Alerts
+If any IP crosses 5 failed attempts in 30 seconds, you will see a Security Alert printed in terminal and saved in threats.txt file.
+
+ Skills Used
+- Python programming
+- Regular Expressions (Regex) for log parsing
+- Real-time file monitoring
+- Brute force detection logic
+- Blue Team defensive security operations
+
+ Project By
+Muhammad Talha Bilal 
